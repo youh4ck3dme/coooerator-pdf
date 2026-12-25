@@ -62,6 +62,16 @@ These are findings from the checked-in migrations and frontend source, **not a l
 
 The connected tool inventory exposes Vercel, Supabase, Lovable Cloud and Macaly Cloud integrations, but no connected Railway, Neon, Cloudflare D1 or standalone PostgreSQL control plane suitable for verifying another existing Operator Cockpit database. No unverified resource is treated as available.
 
+
+### 5. Local development host availability
+
+The connected Desktop Commander devices were all offline during this check. Therefore the Fedora host, Docker daemon and local Supabase CLI could not be verified or used in this session. No local process was started.
+
+### 6. Repository hygiene note — Propulse Rent
+
+The Propulse Rent Git tree contains a tracked `.env` file (350 bytes). Its contents were deliberately **not** opened because it may contain credentials. This is a separate repository hygiene/security item: an owner should verify whether it contains any live secret and rotate affected credentials if necessary. This observation does not establish that the file contains a secret.
+
+
 ## Recommended path
 
 1. Keep the existing Vercel project for the frontend only.
